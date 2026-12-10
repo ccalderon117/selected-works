@@ -1,0 +1,63 @@
+[
+  {
+    "name": "illinois-answers-after",
+    "url": "https://illinoisanswers.org/",
+    "status": 200,
+    "title": "Illinois Answers Project",
+    "evaluationDate": "2026-12-09"
+  },
+  {
+    "name": "chicago-budget",
+    "url": "https://chicagobudget.bettergov.org/2027/",
+    "status": 200,
+    "title": "2027 Chicago Budget Snapshot | BGA Policy",
+    "evaluationDate": "2026-12-09"
+  },
+  {
+    "name": "chicago-budget",
+    "url": "https://chicagobudget.bettergov.org/2027/",
+    "error": "Cannot read properties of null (reading 'ok')",
+    "evaluationDate": "2026-12-09"
+  },
+  {
+    "name": "inside-illinois-jails",
+    "url": "https://projects.illinoisanswers.org/illinois-jail-records-reveal-unusual-events/",
+    "error": "HTTP 403",
+    "evaluationDate": "2026-12-09"
+  },
+  {
+    "name": "chicago-rat-explorer",
+    "url": "https://illinoisanswers.org/2023/08/31/chicago-rat-complaints-map/",
+    "status": 200,
+    "title": "Chicago Rat Problem Map: Search Rat Complaints Across the City - Illinois Answers",
+    "evaluationDate": "2026-12-09",
+    "usedInPortfolio": false,
+    "note": "Visual inspection showed email signup gate rather than interactive map; placeholder retained."
+  },
+  {
+    "name": "chicago-budget-department-1",
+    "url": "https://chicagobudget.bettergov.org/2027/license-appeal-commission/",
+    "result": "Screenshot recovered after interruption; successful HTTP response required by capture script; URL separately verified from published budget index",
+    "usedInPortfolio": true,
+    "evaluationDate": "2026-12-09"
+  },
+  {
+    "name": "chicago-budget-department-2",
+    "url": "https://chicagobudget.bettergov.org/2027/community-commission-for-public-safety-and-accountability/",
+    "result": "Screenshot recovered after interruption; successful HTTP response required by capture script; URL separately verified from published budget index",
+    "usedInPortfolio": true,
+    "evaluationDate": "2026-12-09"
+  },
+  {
+    "name": "illinois-answers-before",
+    "evaluationDate": "2026-12-09",
+    "status": 200,
+    "title": "Better Government Association \u2014 Illinois' Nonpartisan Full-Service Watchdog",
+    "source": "User-provided authenticated legacy viewing environment; address and credentials deliberately omitted.",
+    "usedInPortfolio": true,
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    }
+  }
+]

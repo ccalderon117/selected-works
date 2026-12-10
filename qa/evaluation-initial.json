@@ -1,0 +1,566 @@
+{
+  "evaluationDate": "2026-12-09",
+  "browser": "153.0.8010.12",
+  "methods": "Browser automation; not human manual or screen reader testing",
+  "pages": [
+    {
+      "file": "index.html",
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [],
+        "passes": [
+          "aria-allowed-attr",
+          "aria-conditional-attr",
+          "aria-hidden-body",
+          "aria-prohibited-attr",
+          "aria-valid-attr-value",
+          "aria-valid-attr",
+          "bypass",
+          "color-contrast",
+          "document-title",
+          "duplicate-id-aria",
+          "empty-heading",
+          "heading-order",
+          "html-has-lang",
+          "html-lang-valid",
+          "image-alt",
+          "image-redundant-alt",
+          "landmark-banner-is-top-level",
+          "landmark-contentinfo-is-top-level",
+          "landmark-main-is-top-level",
+          "landmark-no-duplicate-banner",
+          "landmark-no-duplicate-contentinfo",
+          "landmark-no-duplicate-main",
+          "landmark-one-main",
+          "landmark-unique",
+          "link-in-text-block",
+          "link-name",
+          "list",
+          "listitem",
+          "meta-viewport-large",
+          "meta-viewport",
+          "nested-interactive",
+          "page-has-heading-one",
+          "region",
+          "skip-link",
+          "tabindex",
+          "target-size"
+        ],
+        "inapplicable": [
+          "accesskeys",
+          "area-alt",
+          "aria-allowed-role",
+          "aria-braille-equivalent",
+          "aria-command-name",
+          "aria-deprecated-role",
+          "aria-dialog-name",
+          "aria-hidden-focus",
+          "aria-input-field-name",
+          "aria-meter-name",
+          "aria-progressbar-name",
+          "aria-required-attr",
+          "aria-required-children",
+          "aria-required-parent",
+          "aria-roles",
+          "aria-tab-name",
+          "aria-text",
+          "aria-toggle-field-name",
+          "aria-tooltip-name",
+          "aria-treeitem-name",
+          "autocomplete-valid",
+          "avoid-inline-spacing",
+          "blink",
+          "button-name",
+          "definition-list",
+          "dlitem",
+          "empty-table-header",
+          "form-field-multiple-labels",
+          "frame-focusable-content",
+          "frame-tested",
+          "frame-title-unique",
+          "frame-title",
+          "html-xml-lang-mismatch",
+          "input-button-name",
+          "input-image-alt",
+          "label-content-name-mismatch",
+          "label-title-only",
+          "label",
+          "marquee",
+          "meta-refresh",
+          "object-alt",
+          "presentation-role-conflict",
+          "role-img-alt",
+          "scope-attr-valid",
+          "scrollable-region-focusable",
+          "select-name",
+          "server-side-image-map",
+          "summary-name",
+          "svg-img-alt",
+          "table-duplicate-name",
+          "td-headers-attr",
+          "th-has-data-cells",
+          "valid-lang",
+          "video-caption",
+          "no-autoplay-audio"
+        ]
+      },
+      "mobileAxe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": [
+          "aria-allowed-attr",
+          "aria-conditional-attr",
+          "aria-hidden-body",
+          "aria-prohibited-attr",
+          "aria-valid-attr-value",
+          "aria-valid-attr",
+          "bypass",
+          "color-contrast",
+          "document-title",
+          "duplicate-id-aria",
+          "empty-heading",
+          "heading-order",
+          "html-has-lang",
+          "html-lang-valid",
+          "image-alt",
+          "image-redundant-alt",
+          "landmark-banner-is-top-level",
+          "landmark-contentinfo-is-top-level",
+          "landmark-main-is-top-level",
+          "landmark-no-duplicate-banner",
+          "landmark-no-duplicate-contentinfo",
+          "landmark-no-duplicate-main",
+          "landmark-one-main",
+          "landmark-unique",
+          "link-in-text-block",
+          "link-name",
+          "list",
+          "listitem",
+          "meta-viewport-large",
+          "meta-viewport",
+          "nested-interactive",
+          "page-has-heading-one",
+          "region",
+          "skip-link",
+          "tabindex",
+          "target-size"
+        ]
+      },
+      "keyboard": {
+        "skipLink": "passed",
+        "forwardAndReverseTabOrder": [
+          "Skip to content",
+          "Cesar CalderonDigital experience developer",
+          "Selected Work",
+          "About",
+          "Resume",
+          "Contact",
+          "Explore my work",
+          "View resume",
+          "Explore the live website",
+          "Explore the budget platform",
+          "View the interactive story",
+          "Explore the rat complaint map",
+          "Email Cesar to request a resume",
+          "calderoncesar117@gmail.com",
+          "LinkedIn",
+          "GitHub",
+          "Accessibility & Development Notes",
+          "Back to top"
+        ],
+        "visibleFocusAndViewportBounds": "passed"
+      },
+      "layouts": [
+        {
+          "width": 320,
+          "scroll": 320
+        },
+        {
+          "width": 375,
+          "scroll": 375
+        },
+        {
+          "width": 768,
+          "scroll": 768
+        },
+        {
+          "width": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1440,
+          "scroll": 1440
+        }
+      ],
+      "textResize200Percent": {
+        "width": 1280,
+        "scroll": 1280,
+        "bodyFont": "32px"
+      },
+      "textSpacing": {
+        "width": 320,
+        "scroll": 320
+      },
+      "targets": [
+        {
+          "text": "Skip to content",
+          "width": 153.421875,
+          "height": 58.390625,
+          "inlineException": false
+        },
+        {
+          "text": "Cesar CalderonDigital experience developer",
+          "width": 187.546875,
+          "height": 47.59375,
+          "inlineException": false
+        },
+        {
+          "text": "Selected Work",
+          "width": 106.84375,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "About",
+          "width": 45.421875,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Resume",
+          "width": 60.515625,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Contact",
+          "width": 57.890625,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Explore my work",
+          "width": 175.453125,
+          "height": 52.390625,
+          "inlineException": false
+        },
+        {
+          "text": "View resume",
+          "width": 102.3125,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Explore the live website",
+          "width": 189.75,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Explore the budget platform",
+          "width": 226.90625,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "View the interactive story",
+          "width": 205.6875,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Explore the rat complaint map",
+          "width": 242.984375,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Email Cesar to request a resume",
+          "width": 238.296875,
+          "height": 48.390625,
+          "inlineException": true
+        },
+        {
+          "text": "calderoncesar117@gmail.com",
+          "width": 254.1875,
+          "height": 45.6875,
+          "inlineException": false
+        },
+        {
+          "text": "LinkedIn",
+          "width": 65.125,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "GitHub",
+          "width": 53.140625,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Accessibility & Development Notes",
+          "width": 227.109375,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Back to top",
+          "width": 74.09375,
+          "height": 44,
+          "inlineException": false
+        }
+      ],
+      "reducedMotion": "passed",
+      "forcedColorsEmulation": true,
+      "javascriptDisabled": "content and links present",
+      "brokenFragments": [],
+      "consoleAndLocalHttpErrors": [],
+      "semantics": "- link \"Skip to content\":\n  - /url: \"#main\"\n- banner:\n  - link \"Cesar Calderon Digital experience developer\":\n    - /url: index.html\n  - navigation \"Main\":\n    - list:\n      - listitem:\n        - link \"Selected Work\":\n          - /url: \"#work\"\n      - listitem:\n        - link \"About\":\n          - /url: \"#about\"\n      - listitem:\n        - link \"Resume\":\n          - /url: \"#resume\"\n      - listitem:\n        - link \"Contact\":\n          - /url: \"#contact\"\n- main:\n  - region \"I build digital experiences that make complex information accessible.\":\n    - paragraph: Chicago, Illinois · Design meets development\n    - heading \"I build digital experiences that make complex information accessible.\" [level=1]:\n      - text: I build digital experiences that make complex information\n      - emphasis: accessible.\n    - paragraph: I'm Cesar Calderon, a Chicago-based digital experience developer with a background in user experience design and nearly six years of experience building public-facing websites, interactive applications and digital publishing systems.\n    - link \"Explore my work\":\n      - /url: \"#work\"\n    - link \"View resume\":\n      - /url: \"#resume\"\n  - region \"Selected work\":\n    - heading \"Selected work\" [level=2]\n    - paragraph: Editorial platforms. Public information. Useful interfaces.\n    - article \"Transforming a legacy newsroom into a modern digital publishing platform.\":\n      - paragraph: Illinois Answers Project / Website modernization\n      - heading \"Transforming a legacy newsroom into a modern digital publishing platform.\" [level=3]\n      - paragraph: Bringing a new editorial identity to life through a responsive WordPress platform.\n      - figure \"Before · Legacy Drupal platform\":\n        - paragraph: Legacy BGA website Original screenshot to be supplied\n        - text: Before · Legacy Drupal platform\n      - figure \"After · Rebranded WordPress platform\":\n        - img \"Illinois Answers Project homepage showing the rebranded masthead and editorial story layout.\"\n        - text: After · Rebranded WordPress platform\n      - heading \"The problem\" [level=4]\n      - paragraph: A legacy Drupal website needed to support a new newsroom identity and evolving digital publishing requirements.\n      - heading \"My contribution & solution\" [level=4]\n      - paragraph: I helped translate branding and publishing requirements into a responsive WordPress website, working with organizational stakeholders on implementation, publishing workflows and continued platform development.\n      - heading \"Built with\" [level=4]\n      - paragraph: WordPress · Drupal migration · HTML · CSS · JavaScript\n      - link \"Explore the live website\":\n        - /url: https://illinoisanswers.org/\n    - article \"Making complex municipal budgets easier to understand.\":\n      - paragraph: Chicago Budget / Reusable information design\n      - heading \"Making complex municipal budgets easier to understand.\" [level=3]\n      - paragraph: A consistent system for exploring departmental budgets, from publishing workflow to public interface.\n      - figure \"Platform overview\":\n        - img \"Chicago Budget Snapshot homepage introducing the municipal budget and departmental analyses.\"\n        - text: Platform overview\n      - figure \"Reusable departmental layout\":\n        - img \"License Appeal Commission budget page with a large heading, budget summary figures and departmental analysis.\"\n        - text: Reusable departmental layout\n      - figure \"Consistency across departments\":\n        - img \"Community Commission for Public Safety and Accountability budget page using the same heading and budget summary layout.\"\n        - text: Consistency across departments\n      - heading \"The problem\" [level=4]\n      - paragraph: Detailed municipal budget information needed a clear, repeatable presentation across departments.\n      - heading \"My contribution & solution\" [level=4]\n      - paragraph: I developed reusable components, standardized page templates and data visualizations, connecting WordPress and GraphQL publishing workflows to an Astro front end with consistent typography and responsive layouts.\n      - heading \"Built with\" [level=4]\n      - paragraph: Astro · WordPress · GraphQL · AWS S3 · CloudFront\n      - link \"Explore the budget platform\":\n        - /url: https://chicagobudget.bettergov.org/2027/\n    - article \"Designing an interactive experience around complex public records.\":\n      - paragraph: Inside Illinois Jails / Interactive storytelling\n      - heading \"Designing an interactive experience around complex public records.\" [level=3]\n      - figure \"Responsive investigative storytelling\":\n        - paragraph: Inside Illinois Jails Project screenshot to be supplied\n        - text: Responsive investigative storytelling\n      - heading \"The problem\" [level=4]\n      - paragraph: An investigative series needed to present complex jail records in an approachable multimedia experience.\n      - heading \"My contribution & solution\" [level=4]\n      - paragraph: I developed custom responsive layouts, reusable Svelte components and scrolling interactions that bring reporting and multimedia into a clear information hierarchy.\n      - paragraph: Svelte · Responsive CSS · Multimedia · AWS\n      - link \"View the interactive story\":\n        - /url: https://projects.illinoisanswers.org/illinois-jail-records-reveal-unusual-events/\n    - article \"Helping Chicago residents explore public data through interactive maps.\":\n      - paragraph: Chicago Rat Complaint Explorer / Public data tools\n      - heading \"Helping Chicago residents explore public data through interactive maps.\" [level=3]\n      - figure \"Location-based exploration of public data\":\n        - paragraph: Chicago Rat Complaint Explorer Project screenshot to be supplied\n        - text: Location-based exploration of public data\n      - heading \"The problem\" [level=4]\n      - paragraph: Citywide rat complaint data needed a way for readers to explore locations relevant to them.\n      - heading \"My contribution & solution\" [level=4]\n      - paragraph: I developed an interactive map with location search and geocoding, giving readers a geographic interface for exploring a complex public dataset.\n      - paragraph: Mapbox GL JS · JavaScript · Geocoding\n      - link \"Explore the rat complaint map\":\n        - /url: https://illinoisanswers.org/2023/08/31/chicago-rat-complaints-map/\n  - region \"Thoughtful design. Practical engineering.\":\n    - paragraph: A little about me\n    - heading \"Thoughtful design. Practical engineering.\" [level=2]\n    - paragraph: My work sits at the intersection of user experience, technology and public service. I studied computer science and user experience design at DePaul University, where I gained experience in user research, usability testing and prototyping.\n    - paragraph: Since February 2021, I've worked at the Better Government Association and Illinois Answers Project, developing digital products that help journalists, policy teams and the public engage with complex information.\n    - paragraph: I'm particularly interested in building digital experiences that are intuitive, consistent and useful to the people they serve.\n    - heading \"DePaul University\" [level=3]\n    - paragraph: B.S. in Computer Science — Focus on User Experience Magna Cum Laude · 3.8 GPA\n  - region \"How I work\":\n    - heading \"How I work\" [level=2]\n    - heading \"Design & User Experience\" [level=3]\n    - paragraph: Figma, Axure RP, wireframing, prototyping, information architecture, responsive design, academic user research and usability testing.\n    - heading \"Front-End Engineering\" [level=3]\n    - paragraph: HTML, CSS, JavaScript, React, Svelte, Astro, reusable components and templates.\n    - heading \"Interactive Information\" [level=3]\n    - paragraph: D3.js, Chart.js, Mapbox, data visualization and interactive mapping.\n    - heading \"Digital Infrastructure\" [level=3]\n    - paragraph: WordPress, Drupal, GraphQL, AWS S3, CloudFront, Lambda, Git and GitHub.\n  - region \"Resume\":\n    - heading \"Resume\" [level=2]\n    - paragraph:\n      - text: The resume PDF is being prepared for this portfolio.\n      - link \"Email Cesar to request a resume\":\n        - /url: mailto:calderoncesar117@gmail.com?subject=Resume%20request\n      - text: .\n  - region \"Let's build something useful.\":\n    - paragraph: Have a project in mind?\n    - heading \"Let's build something useful.\" [level=2]\n    - link \"calderoncesar117@gmail.com\":\n      - /url: mailto:calderoncesar117@gmail.com\n    - list:\n      - listitem:\n        - link \"LinkedIn\":\n          - /url: https://linkedin.com/in/ccalderon117\n      - listitem:\n        - link \"GitHub\":\n          - /url: https://github.com/ccalderon117\n- contentinfo:\n  - paragraph: Cesar A. Calderon · Chicago\n  - link \"Accessibility & Development Notes\":\n    - /url: accessibility.html\n  - link \"Back to top\":\n    - /url: \"#main\""
+    },
+    {
+      "file": "accessibility.html",
+      "axe": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [],
+        "passes": [
+          "aria-allowed-attr",
+          "aria-conditional-attr",
+          "aria-hidden-body",
+          "aria-prohibited-attr",
+          "aria-valid-attr-value",
+          "aria-valid-attr",
+          "bypass",
+          "color-contrast",
+          "document-title",
+          "duplicate-id-aria",
+          "empty-heading",
+          "heading-order",
+          "html-has-lang",
+          "html-lang-valid",
+          "landmark-banner-is-top-level",
+          "landmark-contentinfo-is-top-level",
+          "landmark-main-is-top-level",
+          "landmark-no-duplicate-banner",
+          "landmark-no-duplicate-contentinfo",
+          "landmark-no-duplicate-main",
+          "landmark-one-main",
+          "landmark-unique",
+          "link-in-text-block",
+          "link-name",
+          "list",
+          "listitem",
+          "meta-viewport-large",
+          "meta-viewport",
+          "page-has-heading-one",
+          "region",
+          "skip-link",
+          "tabindex",
+          "target-size"
+        ],
+        "inapplicable": [
+          "accesskeys",
+          "area-alt",
+          "aria-allowed-role",
+          "aria-braille-equivalent",
+          "aria-command-name",
+          "aria-deprecated-role",
+          "aria-dialog-name",
+          "aria-hidden-focus",
+          "aria-input-field-name",
+          "aria-meter-name",
+          "aria-progressbar-name",
+          "aria-required-attr",
+          "aria-required-children",
+          "aria-required-parent",
+          "aria-roles",
+          "aria-tab-name",
+          "aria-text",
+          "aria-toggle-field-name",
+          "aria-tooltip-name",
+          "aria-treeitem-name",
+          "autocomplete-valid",
+          "avoid-inline-spacing",
+          "blink",
+          "button-name",
+          "definition-list",
+          "dlitem",
+          "empty-table-header",
+          "form-field-multiple-labels",
+          "frame-focusable-content",
+          "frame-tested",
+          "frame-title-unique",
+          "frame-title",
+          "html-xml-lang-mismatch",
+          "image-alt",
+          "image-redundant-alt",
+          "input-button-name",
+          "input-image-alt",
+          "label-content-name-mismatch",
+          "label-title-only",
+          "label",
+          "marquee",
+          "meta-refresh",
+          "nested-interactive",
+          "object-alt",
+          "presentation-role-conflict",
+          "role-img-alt",
+          "scope-attr-valid",
+          "scrollable-region-focusable",
+          "select-name",
+          "server-side-image-map",
+          "summary-name",
+          "svg-img-alt",
+          "table-duplicate-name",
+          "td-headers-attr",
+          "th-has-data-cells",
+          "valid-lang",
+          "video-caption",
+          "no-autoplay-audio"
+        ]
+      },
+      "mobileAxe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": [
+          "aria-allowed-attr",
+          "aria-conditional-attr",
+          "aria-hidden-body",
+          "aria-prohibited-attr",
+          "aria-valid-attr-value",
+          "aria-valid-attr",
+          "bypass",
+          "color-contrast",
+          "document-title",
+          "duplicate-id-aria",
+          "empty-heading",
+          "heading-order",
+          "html-has-lang",
+          "html-lang-valid",
+          "landmark-banner-is-top-level",
+          "landmark-contentinfo-is-top-level",
+          "landmark-main-is-top-level",
+          "landmark-no-duplicate-banner",
+          "landmark-no-duplicate-contentinfo",
+          "landmark-no-duplicate-main",
+          "landmark-one-main",
+          "landmark-unique",
+          "link-in-text-block",
+          "link-name",
+          "list",
+          "listitem",
+          "meta-viewport-large",
+          "meta-viewport",
+          "page-has-heading-one",
+          "region",
+          "skip-link",
+          "tabindex",
+          "target-size"
+        ]
+      },
+      "keyboard": {
+        "skipLink": "passed",
+        "forwardAndReverseTabOrder": [
+          "Skip to content",
+          "Cesar CalderonDigital experience developer",
+          "Back to selected work",
+          "WCAG 2.2 Level AA",
+          "Revised Section 508 Standards, E205",
+          "calderoncesar117@gmail.com",
+          "Return to portfolio",
+          "Back to top"
+        ],
+        "visibleFocusAndViewportBounds": "passed"
+      },
+      "layouts": [
+        {
+          "width": 320,
+          "scroll": 320
+        },
+        {
+          "width": 375,
+          "scroll": 375
+        },
+        {
+          "width": 768,
+          "scroll": 768
+        },
+        {
+          "width": 1280,
+          "scroll": 1280
+        },
+        {
+          "width": 1440,
+          "scroll": 1440
+        }
+      ],
+      "textResize200Percent": {
+        "width": 1280,
+        "scroll": 1280,
+        "bodyFont": "32px"
+      },
+      "textSpacing": {
+        "width": 320,
+        "scroll": 320
+      },
+      "targets": [
+        {
+          "text": "Skip to content",
+          "width": 153.421875,
+          "height": 58.390625,
+          "inlineException": false
+        },
+        {
+          "text": "Cesar CalderonDigital experience developer",
+          "width": 187.546875,
+          "height": 47.59375,
+          "inlineException": false
+        },
+        {
+          "text": "Back to selected work",
+          "width": 175.171875,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "WCAG 2.2 Level AA",
+          "width": 274.21875,
+          "height": 48.390625,
+          "inlineException": true
+        },
+        {
+          "text": "Revised Section 508 Standards, E205",
+          "width": 270.71875,
+          "height": 48.390625,
+          "inlineException": true
+        },
+        {
+          "text": "calderoncesar117@gmail.com",
+          "width": 225.9375,
+          "height": 22,
+          "inlineException": true
+        },
+        {
+          "text": "Return to portfolio",
+          "width": 122.453125,
+          "height": 44,
+          "inlineException": false
+        },
+        {
+          "text": "Back to top",
+          "width": 74.09375,
+          "height": 44,
+          "inlineException": false
+        }
+      ],
+      "reducedMotion": "passed",
+      "forcedColorsEmulation": true,
+      "javascriptDisabled": "content and links present",
+      "brokenFragments": [],
+      "consoleAndLocalHttpErrors": [],
+      "semantics": "- link \"Skip to content\":\n  - /url: \"#main\"\n- banner:\n  - link \"Cesar Calderon Digital experience developer\":\n    - /url: index.html\n  - navigation \"Main\":\n    - link \"Back to selected work\":\n      - /url: index.html#work\n- main:\n  - paragraph: A considered approach to development\n  - heading \"Accessibility & Development Notes\" [level=1]\n  - paragraph: This portfolio is being developed with accessibility as a core engineering requirement. These notes describe the work completed and the verification still needed.\n  - paragraph:\n    - text: \"Most recent evaluation:\"\n    - time: December 9, 2026\n    - text: .\n  - region \"Standards targeted\":\n    - heading \"Standards targeted\" [level=2]\n    - paragraph:\n      - text: The development target is\n      - link \"WCAG 2.2 Level AA\":\n        - /url: https://www.w3.org/TR/WCAG22/\n      - text: . The evaluation also considers the web content requirements of the\n      - link \"Revised Section 508 Standards, E205\":\n        - /url: https://www.access-board.gov/ict/#E205-content\n      - text: \", which incorporate WCAG 2.0 Level A and AA. This is a development target, not a statement of formal conformance or legal certification.\"\n  - region \"Built into the site\":\n    - heading \"Built into the site\" [level=2]\n    - list:\n      - listitem: Semantic landmarks, a logical heading hierarchy, descriptive links and a skip-to-content link.\n      - listitem: Native keyboard-accessible links, visible focus indicators and navigation that remains available on small screens.\n      - listitem: Responsive layouts, relative text sizes and no restrictions on browser zoom.\n      - listitem: Underlined content links, text labels and a restrained color palette; information does not depend on color alone.\n      - listitem: Reduced-motion support and no autoplay, timed content or custom gesture controls.\n      - listitem: Descriptive alternative text for project screenshots when supplied. Until then, visible text identifies each missing image.\n      - listitem: Core content and navigation available without JavaScript or third-party libraries.\n  - region \"Testing and verified results\":\n    - heading \"Testing and verified results\" [level=2]\n    - paragraph: Evaluation is in progress. Results will be recorded after the available checks have run.\n  - region \"Issues and changes\":\n    - heading \"Issues and changes\" [level=2]\n    - paragraph: No existing site was present when development began. Missing project images and the resume PDF were identified during setup. Screenshot areas use explicit text placeholders, and resume links lead to an on-page request option rather than a missing download.\n    - paragraph: Testing findings and any further fixes will be recorded here after evaluation.\n  - region \"Known limitations\":\n    - heading \"Known limitations\" [level=2]\n    - paragraph: Project screenshots and the resume PDF have not been supplied. Their content, alternative text and document accessibility will need review when added. External project websites are outside the scope of this evaluation.\n    - paragraph: Screen reader testing, hands-on keyboard and zoom evaluation, and real mobile touch testing still require human verification. Automated checks alone cannot establish accessibility conformance.\n  - region \"Report an accessibility concern\":\n    - heading \"Report an accessibility concern\" [level=2]\n    - paragraph:\n      - text: Email\n      - link \"calderoncesar117@gmail.com\":\n        - /url: mailto:calderoncesar117@gmail.com?subject=Portfolio%20accessibility%20concern\n      - text: . If possible, include the page, the difficulty encountered, and your browser or assistive technology so I can investigate.\n- contentinfo:\n  - paragraph: Cesar A. Calderon · Chicago\n  - link \"Return to portfolio\":\n    - /url: index.html\n  - link \"Back to top\":\n    - /url: \"#main\""
+    }
+  ]
+}

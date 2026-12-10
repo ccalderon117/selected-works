@@ -1,0 +1,121 @@
+{
+  "evaluationDate": "2026-12-09",
+  "method": "Python sRGB token contrast calculation and HTMLParser source checks; not browser or manual testing",
+  "contrast": [
+    {
+      "foreground": "ink",
+      "background": "paper",
+      "ratio": 13.05,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "muted",
+      "background": "paper",
+      "ratio": 6.2,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "accent",
+      "background": "paper",
+      "ratio": 7.15,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "muted",
+      "background": "surface",
+      "ratio": 5.61,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "accent",
+      "background": "surface",
+      "ratio": 6.46,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "white",
+      "background": "accent",
+      "ratio": 7.8,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "paper",
+      "background": "accent",
+      "ratio": 7.15,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "line",
+      "background": "paper",
+      "ratio": 3.48,
+      "minimum": 3,
+      "passed": true
+    },
+    {
+      "foreground": "line",
+      "background": "surface",
+      "ratio": 3.14,
+      "minimum": 3,
+      "passed": true
+    }
+  ],
+  "source": [
+    {
+      "file": "index.html",
+      "uniqueIds": true,
+      "headingLevels": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "oneH1": true,
+      "allImagesNamed": true,
+      "missingReferencedAssets": []
+    },
+    {
+      "file": "accessibility.html",
+      "uniqueIds": true,
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "oneH1": true,
+      "allImagesNamed": true,
+      "missingReferencedAssets": []
+    }
+  ]
+}
