@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { spawn } = require('node:child_process');
 const root = process.cwd();
-const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.webp': 'image/webp', '.png': 'image/png' };
+const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.webp': 'image/webp', '.png': 'image/png', '.pdf': 'application/pdf' };
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://localhost');
   if (url.pathname === '/favicon.ico') { res.writeHead(204); return res.end(); }
@@ -27,7 +27,7 @@ server.listen(0, '127.0.0.1', async () => {
     const evaluation = await run(['qa/evaluate.cjs']);
     if (evaluation) process.exitCode = evaluation;
     if (process.env.LIGHTHOUSE_CLI) {
-      for (const page of ['index', 'accessibility']) {
+      for (const page of ['index', 'accessibility', 'resume']) {
         const result = await run([process.env.LIGHTHOUSE_CLI, base + page + '.html', '--only-categories=accessibility', '--chrome-flags=--headless --no-sandbox', '--output=json', `--output-path=qa/lighthouse-${page}.json`, '--quiet']);
         if (result) process.exitCode = result;
       }

@@ -8,7 +8,7 @@ const output = process.env.REPORT_NAME || 'qa/evaluation.json';
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH, headless: true });
   const report = { evaluationDate: '2026-12-09', browser: await browser.version(), methods: 'Browser automation; not human manual or screen reader testing', pages: [] };
-  for (const file of ['index.html', 'accessibility.html']) {
+  for (const file of ['index.html', 'accessibility.html', 'resume.html']) {
     const errors = [];
     const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
     page.on('pageerror', error => errors.push(error.message));

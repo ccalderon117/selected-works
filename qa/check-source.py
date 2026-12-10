@@ -39,7 +39,7 @@ for foreground, background, threshold in pairs:
     contrast.append(dict(foreground=foreground, background=background, ratio=round(ratio, 2),
                          minimum=threshold, passed=ratio >= threshold))
 pages = []
-for filename in ['index.html', 'accessibility.html']:
+for filename in ['index.html', 'accessibility.html', 'resume.html']:
     parser = SourceCheck()
     parser.feed(Path(filename).read_text())
     pages.append(dict(file=filename, uniqueIds=len(parser.ids) == len(set(parser.ids)),
@@ -52,4 +52,4 @@ report = dict(evaluationDate='2026-12-09',
 Path('qa/source-checks.json').write_text(json.dumps(report, indent=2) + '\n')
 assert all(r['passed'] for r in contrast), 'Palette contrast failure'
 assert all(r['uniqueIds'] and r['oneH1'] and r['allImagesNamed'] and not r['missingReferencedAssets'] for r in pages), 'HTML source check failure'
-print('Palette contrast and HTML source checks passed for both pages.')
+print('Palette contrast and HTML source checks passed for all three HTML pages.')

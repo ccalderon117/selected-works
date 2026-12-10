@@ -116,6 +116,26 @@
       "oneH1": true,
       "allImagesNamed": true,
       "missingReferencedAssets": []
+    },
+    {
+      "file": "resume.html",
+      "uniqueIds": true,
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3
+      ],
+      "oneH1": true,
+      "allImagesNamed": true,
+      "missingReferencedAssets": []
     }
   ]
 }

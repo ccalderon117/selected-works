@@ -10,24 +10,28 @@ From this directory run `python3 -m http.server 8000 --bind 127.0.0.1`, then vis
 
 Edit project text, links and image descriptions directly in `index.html`. Colors, spacing, typography and layout tokens are at the top of `styles.css`.
 
-Actual public-site captures, when available, live in `assets/images/`; provenance is recorded in `qa/project-captures.json`. They illustrate current published work, not historical launch states. The legacy BGA screenshot was captured from the viewing environment supplied by Cesar. Its address and credentials are not published. A visible text placeholder remains for every unsupplied asset.
+Actual public-site captures, when available, live in `assets/images/`; provenance is recorded in `qa/project-captures.json`. They illustrate current published work, not historical launch states. The legacy BGA screenshot was captured from the viewing environment supplied by Cesar. Its address and credentials are not published. Jails and the Rat Map are intentionally presented as text-only project summaries with live links; no preview assets are required.
 
 To replace a screenshot:
 
 1. Place an optimized real screenshot in `assets/images/`, preferably WebP.
-2. Replace the corresponding `.image-placeholder` div with a native `<img class="project-image" src="assets/images/your-file.webp" width="1440" height="1000" loading="lazy" decoding="async" alt="Meaningful description">`. Set width and height to the actual image dimensions. Existing screenshots provide working examples.
-3. Review the suggested `data-alt` description on the placeholder against the actual image and use an appropriate `alt` attribute. Describe relevant content rather than writing “image of.”
+2. Add or replace a native `<img class="project-image" src="assets/images/your-file.webp" width="1440" height="1000" loading="lazy" decoding="async" alt="Meaningful description">`. Set width and height to the actual image dimensions. Existing screenshots provide working examples.
+3. Review the actual image and use a meaningful `alt` attribute. Describe relevant content rather than writing “image of.”
 4. Verify captions, readability and layout again. Project information remains in text and does not rely on reading screenshots. Do not add a reference until the local file exists.
 
-The project summaries, screenshots, captions and navigation all work without JavaScript. Missing assets remain labeled text placeholders.
+The project summaries, screenshots, captions and navigation all work without JavaScript. Jails and the Rat Map have no image previews.
 
 ## Resume
 
-Existing resume PDFs in the destination repository are retained but are not newly linked or audited by this version. Place the approved resume for this portfolio at `assets/cesar-calderon-resume.pdf`. Replace the current resume section's availability message with a descriptive download link, including the file type (PDF). Header and hero resume links already point to this section. Check PDF tagging, reading order, document title, language, links and text extraction; offer an HTML equivalent. The repository deliberately does not invent a resume PDF or link to a missing download. Do not publish a personal phone number.
+The current download is `assets/cesar-calderon-resume.pdf`, prepared from the latest supplied `Cesar_Calderon_UI_UXResume.pdf`. The source original is preserved locally. The public copy removes the personal phone number in accordance with the original brief and adds document title, author and English language metadata. Other resume content is retained, including the updated Chicago Public Schools Teacher’s Aide experience (2018–2021).
+
+`resume.html` provides a semantic HTML version alongside the one-page PDF. The header and hero resume links lead to the section offering both formats. The PDF is untagged; searchable text and metadata do not establish PDF accessibility. Screen reader and PDF reading-order review remain outstanding. Older PDFs already present in the destination repository remain unlinked by this version.
+
+To update the resume, replace the public PDF and update `resume.html` from the same approved version. Review personal contact information, tags, title, language, reading order and links before publishing.
 
 ## GitHub Pages
 
-Push these files to your own GitHub repository. In Settings → Pages choose **Deploy from a branch**, select the desired branch and **/(root)**, and save. All local assets and page links use relative paths so repository-subdirectory deployments work. No server logic or build is required. If using a curated deployment action instead, upload only `index.html`, `accessibility.html`, `styles.css`, `script.js` and `assets/`.
+Push these files to your own GitHub repository. In Settings → Pages choose **Deploy from a branch**, select the desired branch and **/(root)**, and save. All local assets and page links use relative paths so repository-subdirectory deployments work. No server logic or build is required. If using a curated deployment action instead, upload only `index.html`, `accessibility.html`, `resume.html`, `styles.css`, `script.js` and `assets/`.
 
 Before publication, review the copy, screenshots and resume, run the accessibility checks, and update the evaluation date in both accessibility documents. The rat map article URL was verified from the published Illinois Answers article; supplied project links are identified in the capture report, including any failed capture. External sites are outside this portfolio's accessibility audit.
 
